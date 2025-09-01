@@ -1,0 +1,21 @@
+/* Using Tailwind CSS via CDN, this file is for custom styles if needed. */
+/* For this example, most styling is handled by Tailwind classes in the HTML. */
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Custom styles for the project card hover effect */
+.project-card .media-container .video-overlay {
+    transition: opacity 0.3s ease-in-out;
+}
+
+.project-card:hover .media-container .video-overlay {
+    opacity: 1;
+}
+
+/* Lightbox styles */
+#lightbox {
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
